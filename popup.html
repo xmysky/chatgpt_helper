@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Z2U Chat Helper</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 10px;
+            width: 320px;
+        }
+        
+        button {
+            margin-bottom: 10px;
+            width: 100%;
+            padding: 6px;
+            font-weight: bold;
+        }
+        
+        ul {
+            padding-left: 15px;
+            margin: 0;
+        }
+        
+        li {
+            margin: 4px 0;
+            font-size: 14px;
+        }
+        
+        a {
+            color: blue;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        
+        .message {
+            font-size: 12px;
+            margin: 5px 0;
+            padding: 4px;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <button id="extractIds">Extract IDs</button>
+    <ul id="userList">
+        <li>No data yet</li>
+    </ul>
+
+    <button id="readMessages">Read Messages</button>
+    <div id="messages"></div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
